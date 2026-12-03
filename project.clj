@@ -8,7 +8,7 @@
                                     :username :env/clojars_user
                                     :password :env/clojars_pass}]]
 
-  :dependencies [[org.clojure/clojure "1.12.7"]
+  :dependencies [[org.clojure/clojure "1.12.8"]
                  [org.clojars.jj/majavat "2.5.6"]]
 
   :profiles {:test {:global-vars    {*warn-on-reflection* true}
